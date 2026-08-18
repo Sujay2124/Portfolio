@@ -3515,3 +3515,120 @@ ul.blog_pagination li a:hover {
 .company-design-area img {
     object-fit: contain;
 }
+/* =====================================================
+   MOMENTS & ACHIEVEMENTS
+===================================================== */
+
+.moments-area {
+    padding-top: 100px;
+    padding-bottom: 100px;
+    background: #ffffff;
+}
+
+/* Section title */
+.moments-area .section-title h2 {
+    color: #000000;
+}
+
+
+/* =========================
+   PHOTO CARD
+========================= */
+
+.moment-card {
+    overflow: hidden;
+    border-radius: 16px;
+    background: #ffffff;
+    border: 1px solid #e5e5e5;
+    transition: all 0.4s ease;
+}
+
+
+/* =========================
+   IMAGE
+========================= */
+
+.moment-image {
+    width: 100%;
+    height: 360px;
+    overflow: hidden;
+}
+
+.moment-image img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+
+/* =========================
+   CONTENT
+========================= */
+
+.moment-content {
+    padding: 22px 20px;
+    background: #ffffff;
+}
+
+.moment-content h3 {
+    margin: 0 0 8px;
+
+    color: #000000;
+
+    font-family: "Oswald", sans-serif;
+
+    font-size: 24px;
+    line-height: 1.3;
+
+    text-transform: uppercase;
+}
+
+.moment-content p {
+    margin: 0;
+
+    color: #777777;
+
+    font-size: 14px;
+    line-height: 22px;
+}
+
+
+/* =========================
+   HOVER EFFECT
+========================= */
+
+.moment-card:hover {
+    transform: translateY(-8px);
+
+    border-color: #000000;
+
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.12);
+}
+
+.moment-card:hover .moment-image img {
+    transform: scale(1.06);
+}
+
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width: 767px) {
+
+    .moments-area {
+        padding-top: 70px;
+        padding-bottom: 70px;
+    }
+
+    .moment-image {
+        height: 300px;
+    }
+
+    .moment-content h3 {
+        font-size: 21px;
+    }
+
+}
